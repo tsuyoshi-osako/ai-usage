@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:35:16+09:00",
+  "updated_at": "2026-11-29T04:05:11+09:00",
   "services": [
     {
       "name": "Muse",
@@ -23,12 +23,12 @@
         "resets_in_days": 0
       },
       "weekly": {
-        "used_percent": 6.0,
-        "remaining_percent": 94.0,
+        "used_percent": 7.0,
+        "remaining_percent": 93.0,
         "resets_at": "2026-12-03T17:35:25+09:00",
         "resets_in_days": 4
       },
-      "snapshot_at": "2026-11-29T03:35:23+09:00"
+      "snapshot_at": "2026-11-29T04:05:19+09:00"
     }
   ]
 }
