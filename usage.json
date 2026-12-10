@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:35:09+09:00",
+  "updated_at": "2026-12-10T18:05:09+09:00",
   "services": [
     {
       "name": "Muse",
@@ -19,16 +19,16 @@
       "five_hour": {
         "used_percent": 0.0,
         "remaining_percent": 100.0,
-        "resets_at": "2026-12-10T22:35:22+09:00",
+        "resets_at": "2026-12-10T22:35:23+09:00",
         "resets_in_days": 0
       },
       "weekly": {
         "used_percent": 0.0,
         "remaining_percent": 100.0,
-        "resets_at": "2026-12-17T17:35:22+09:00",
+        "resets_at": "2026-12-17T17:35:23+09:00",
         "resets_in_days": 7
       },
-      "snapshot_at": "2026-12-10T17:35:21+09:00"
+      "snapshot_at": "2026-12-10T18:05:21+09:00"
     }
   ]
 }
