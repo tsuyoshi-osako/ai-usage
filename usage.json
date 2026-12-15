@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:35:09+09:00",
+  "updated_at": "2026-12-16T00:05:14+09:00",
   "services": [
     {
       "name": "Muse",
@@ -7,7 +7,7 @@
         "used_percent": 7.0,
         "remaining_percent": 93.0,
         "resets_at": "2026-12-17T10:05:00+09:00",
-        "resets_in_days": 2
+        "resets_in_days": 1
       }
     },
     {
@@ -17,8 +17,8 @@
     {
       "name": "Codex",
       "five_hour": {
-        "used_percent": 2.0,
-        "remaining_percent": 98.0,
+        "used_percent": 3.0,
+        "remaining_percent": 97.0,
         "resets_at": "2026-12-16T01:05:22+09:00",
         "resets_in_days": 0
       },
@@ -26,9 +26,9 @@
         "used_percent": 39.0,
         "remaining_percent": 61.0,
         "resets_at": "2026-12-19T13:05:21+09:00",
-        "resets_in_days": 4
+        "resets_in_days": 3
       },
-      "snapshot_at": "2026-12-15T23:35:20+09:00"
+      "snapshot_at": "2026-12-16T00:05:25+09:00"
     }
   ]
 }
