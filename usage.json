@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T12:35:09+09:00",
+  "updated_at": "2026-12-15T13:05:12+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly": {
-        "used_percent": 6.0,
-        "remaining_percent": 94.0,
+        "used_percent": 7.0,
+        "remaining_percent": 93.0,
         "resets_at": "2026-12-17T10:05:00+09:00",
         "resets_in_days": 2
       }
@@ -25,10 +25,10 @@
       "weekly": {
         "used_percent": 32.0,
         "remaining_percent": 68.0,
-        "resets_at": "2026-12-19T13:05:22+09:00",
+        "resets_at": "2026-12-19T13:05:21+09:00",
         "resets_in_days": 4
       },
-      "snapshot_at": "2026-12-15T12:35:21+09:00"
+      "snapshot_at": "2026-12-15T13:05:23+09:00"
     }
   ]
 }
