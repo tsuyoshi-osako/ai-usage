@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:05:07+09:00",
+  "updated_at": "2026-12-18T14:35:15+09:00",
   "services": [
     {
       "name": "Muse",
@@ -13,14 +13,14 @@
     {
       "name": "Claude Code",
       "five_hour": {
-        "used_percent": 9.0,
-        "remaining_percent": 91.0,
+        "used_percent": 14.0,
+        "remaining_percent": 86.0,
         "resets_at": "2026-12-18T18:30:00+09:00",
         "resets_in_days": 0
       },
       "weekly": {
-        "used_percent": 29.0,
-        "remaining_percent": 71.0,
+        "used_percent": 30.0,
+        "remaining_percent": 70.0,
         "resets_at": "2026-12-23T18:00:00+09:00",
         "resets_in_days": 5
       }
@@ -39,7 +39,7 @@
         "resets_at": "2026-12-24T03:05:36+09:00",
         "resets_in_days": 5
       },
-      "snapshot_at": "2026-12-18T14:05:19+09:00"
+      "snapshot_at": "2026-12-18T14:35:26+09:00"
     }
   ]
 }
