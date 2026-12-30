@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:05:14+09:00",
+  "updated_at": "2026-12-30T16:35:09+09:00",
   "services": [
     {
       "name": "Muse",
@@ -12,20 +12,15 @@
     },
     {
       "name": "Claude Code",
-      "five_hour": null,
-      "weekly": {
-        "used_percent": 43.0,
-        "remaining_percent": 57.0,
-        "resets_at": "2026-12-30T18:00:00+09:00",
-        "resets_in_days": 0
-      }
+      "error": "取得できませんでした（HTTP 401）",
+      "stale": true
     },
     {
       "name": "Codex",
       "five_hour": {
         "used_percent": 0.0,
         "remaining_percent": 100.0,
-        "resets_at": "2026-12-30T21:05:25+09:00",
+        "resets_at": "2026-12-30T21:05:27+09:00",
         "resets_in_days": 0
       },
       "weekly": {
@@ -34,7 +29,7 @@
         "resets_at": "2027-01-06T11:05:23+09:00",
         "resets_in_days": 7
       },
-      "snapshot_at": "2026-12-30T16:05:26+09:00"
+      "snapshot_at": "2026-12-30T16:35:24+09:00"
     }
   ]
 }
